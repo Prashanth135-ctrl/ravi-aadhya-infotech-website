@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Join Ravi Aadhya Infotech LLP — explore careers, internships, and trainee programs in AI/ML, EdTech, and enterprise software engineering.">
+  <title>Careers & Internships | Ravi Aadhya Infotech LLP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="main-nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-icon">◇</span>
+        <span class="nav__logo-text">RAVI AADHYA <span class="accent">INFOTECH</span></span>
+      </a>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="about.html" class="nav__link">About</a></li>
+        <li><a href="services.html" class="nav__link">Services</a></li>
+        <li><a href="careers.html" class="nav__link active">Careers</a></li>
+        <li><a href="contact.html" class="nav__link nav__link--cta">Contact Us</a></li>
+      </ul>
+      <button class="nav__hamburger" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="page-hero__bg"></div>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>›</span> <span>Careers</span>
+        </nav>
+        <h1>Careers &amp; Internships</h1>
+        <p>Join an elite cohort of brilliant minds building the future of educational technology.</p>
+      </div>
+    </section>
+
+    <!-- Value Proposition Section -->
+    <section class="section reveal">
+      <div class="container">
+        <span class="section-label">Why Join Us</span>
+        <h2>An Unparalleled Learning Experience</h2>
+        <p>We offer deep-dive, hands-on, 120-hour specialized technical tracks where interns construct live multi-agent environments, computer vision models, and enterprise-grade software.</p>
+
+        <div class="value-grid reveal-stagger">
+          <div class="value-card reveal">
+            <div class="value-card__icon">🔬</div>
+            <h3 class="value-card__title">Cutting-Edge Tech</h3>
+            <p class="value-card__desc">Work with Agentic AI, computer vision, NLP, and multi-agent systems — technologies that define the future.</p>
+          </div>
+          <div class="value-card reveal">
+            <div class="value-card__icon">🏛️</div>
+            <h3 class="value-card__title">University Integration</h3>
+            <p class="value-card__desc">Build solutions deployed at real academic institutions. Your code impacts thousands of students and educators.</p>
+          </div>
+          <div class="value-card reveal">
+            <div class="value-card__icon">🚀</div>
+            <h3 class="value-card__title">Elite Mentorship</h3>
+            <p class="value-card__desc">120+ hours of hands-on training with direct mentorship from industry professionals and technology leaders.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Smart Application Gateway Section -->
+    <section class="section reveal">
+      <div class="container container--narrow">
+        <span class="section-label">Eligibility Check</span>
+        <h2 style="text-align:center;">Smart Application Gateway</h2>
+        <p style="text-align:center;">We maintain high academic standards. Verify your eligibility before applying.</p>
+
+        <div class="gateway" id="eligibility-gateway">
+          <div class="gateway__header">
+            <h3>Check Your Eligibility</h3>
+            <p class="text-muted">Minimum requirement: 9.0 CGPA or 90% aggregate</p>
+          </div>
+
+          <div class="gateway__toggle" id="score-toggle">
+            <button class="gateway__toggle-btn active" type="button">CGPA (10-Point Scale)</button>
+            <button class="gateway__toggle-btn" type="button">Percentage (%)</button>
+          </div>
+
+          <div class="form-group">
+            <label for="score-input">Enter Your Score</label>
+            <input type="number" class="form-input" id="score-input" step="0.1" min="0" max="10" placeholder="e.g., 9.2" required>
+            <span class="form-hint" id="score-hint">Enter your current aggregate CGPA on a 10-point scale</span>
+          </div>
+
+          <button class="btn btn--primary btn--block" id="check-btn" type="button">Check Eligibility →</button>
+
+          <div class="gateway__result" id="gateway-result" style="display:none;"></div>
+
+          <!-- Honeypot -->
+          <div class="ohnohoney">
+            <label for="website-honey">Leave this empty</label>
+            <input type="text" name="website" id="website-honey" tabindex="-1" autocomplete="off">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Application Form (hidden initially) -->
+    <section class="section">
+      <div class="container container--narrow">
+        <div class="application-form" id="application-form">
+          <h3>🎉 Complete Your Application</h3>
+
+          <form action="#" method="POST" id="career-application-form">
+            <div class="form-group">
+              <label for="app-name">Full Name</label>
+              <input type="text" class="form-input" id="app-name" name="fullname" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="app-email">Email</label>
+              <input type="email" class="form-input" id="app-email" name="email" placeholder="you@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="app-phone">Phone</label>
+              <input type="tel" class="form-input" id="app-phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+            </div>
+
+            <div class="form-group">
+              <label for="app-university">University / College</label>
+              <input type="text" class="form-input" id="app-university" name="university" placeholder="Your university or college name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="app-branch">Branch / Department</label>
+              <input type="text" class="form-input" id="app-branch" name="branch" placeholder="e.g., Computer Science & Engineering" required>
+            </div>
+
+            <div class="form-group">
+              <label for="app-score">Score</label>
+              <input type="text" class="form-input" id="app-score" name="score" placeholder="Pre-filled from eligibility check" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="app-position">Position</label>
+              <select class="form-input" id="app-position" name="position" required>
+                <option value="" disabled selected>Select a position</option>
+                <option value="ai-ml-intern">AI/ML Research Intern</option>
+                <option value="fullstack-edtech">Full-Stack EdTech Developer</option>
+                <option value="software-trainee">Software Engineering Trainee</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="app-resume">Resume Upload</label>
+              <input type="file" class="form-input" id="app-resume" name="resume" accept=".pdf,.doc,.docx" required>
+            </div>
+
+            <div class="form-group">
+              <label for="app-cover">Cover Note</label>
+              <textarea class="form-input" id="app-cover" name="cover" rows="5" placeholder="Tell us why you're excited about this opportunity and what you bring to the table..."></textarea>
+            </div>
+
+            <!-- Honeypot -->
+            <div class="ohnohoney">
+              <label for="app-website-honey">Leave this empty</label>
+              <input type="text" name="app_website" id="app-website-honey" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--block">Submit Application →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Active Openings Section -->
+    <section class="section reveal">
+      <div class="container">
+        <span class="section-label">Open Positions</span>
+        <h2 style="text-align:center;">Active Openings</h2>
+
+        <div class="grid grid--3 reveal-stagger">
+          <article class="card job-card reveal">
+            <span class="badge">INTERNSHIP</span>
+            <h3>AI/ML Research Intern</h3>
+            <p>Work on cutting-edge Agentic AI architectures, build multi-agent systems, and develop computer vision models for educational analytics.</p>
+            <div class="feature-list">
+              <span class="badge">Python</span>
+              <span class="badge">TensorFlow</span>
+              <span class="badge">Computer Vision</span>
+              <span class="badge">NLP</span>
+            </div>
+            <a href="#eligibility-gateway" class="btn btn--primary" data-apply>Apply Now →</a>
+          </article>
+
+          <article class="card job-card reveal">
+            <span class="badge">INTERNSHIP</span>
+            <h3>Full-Stack EdTech Developer</h3>
+            <p>Design and build next-generation educational platforms, learning management systems, and campus resource hubs using modern web technologies.</p>
+            <div class="feature-list">
+              <span class="badge">React</span>
+              <span class="badge">Node.js</span>
+              <span class="badge">PostgreSQL</span>
+              <span class="badge">REST APIs</span>
+            </div>
+            <a href="#eligibility-gateway" class="btn btn--primary" data-apply>Apply Now →</a>
+          </article>
+
+          <article class="card job-card reveal">
+            <span class="badge">TRAINEE</span>
+            <h3>Software Engineering Trainee</h3>
+            <p>Join our engineering team to build scalable enterprise software, develop APIs, and implement automated workflow systems.</p>
+            <div class="feature-list">
+              <span class="badge">JavaScript</span>
+              <span class="badge">Python</span>
+              <span class="badge">Git</span>
+              <span class="badge">System Design</span>
+            </div>
+            <a href="#eligibility-gateway" class="btn btn--primary" data-apply>Apply Now →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta reveal">
+      <div class="container" style="text-align:center;">
+        <h2>Have Questions About Our Programs?</h2>
+        <a href="contact.html" class="btn btn--primary">Contact Us</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="nav__logo">
+            <span class="nav__logo-icon">◇</span>
+            <span class="nav__logo-text">RAVI AADHYA <span class="accent">INFOTECH</span></span>
+          </a>
+          <p>Empowering the future of education through intelligent technology. Building next-generation EdTech solutions and AI-driven systems.</p>
+        </div>
+        <div>
+          <h5>QUICK LINKS</h5>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>SERVICES</h5>
+          <ul class="footer__links">
+            <li><a href="services.html">EdTech Solutions</a></li>
+            <li><a href="services.html">AI &amp; Analytics</a></li>
+            <li><a href="services.html">IT Consulting</a></li>
+            <li><a href="careers.html">Internship Programs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>CONTACT</h5>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">✉</span>
+            <span>ceo.aadhyainfotech@gmail.com</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">⌖</span>
+            <span>Gayathri Nagar, Vijayawada, Andhra Pradesh, India</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bar">
+        <span>© 2024 Ravi Aadhya Infotech LLP. All rights reserved.</span>
+        <span>Vijayawada, Andhra Pradesh</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/careers.js"></script>
+</body>
+</html>
